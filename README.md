@@ -28,6 +28,7 @@ This analyser:
 
 ## Files in This Repo
 
+```
 case-backlog-analyser/
 │
 ├── case_backlog_analyser.py      # Main analysis script
@@ -36,6 +37,7 @@ case-backlog-analyser/
 ├── outputs/
 │   └── case_backlog_dashboard.png  # Generated dashboard
 └── README.md
+```
 
 ---
 
